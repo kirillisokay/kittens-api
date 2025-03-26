@@ -1,0 +1,17 @@
+<div class="grid grid-cols-1 grid-rows-3 gap-4">
+  <div>
+    <h1>All Kittens</h1>
+  </div>
+  <div>
+    <ul>
+      <% @kittens.each do |kitten| %>
+        <li>
+          <%= link_to kitten.name, kitten_path(kitten) %>
+        </li>
+      <% end %>
+    </ul>
+  </div>
+  <div>
+    <%= link_to 'New Kitten', new_kitten_path %>
+  </div>
+</div>
